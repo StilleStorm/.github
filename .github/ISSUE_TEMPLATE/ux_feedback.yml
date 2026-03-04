@@ -1,0 +1,62 @@
+name: UX Feedback
+description: Something feels off — confusing, slow, or could be better
+labels: ["ux"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        UX feedback is gold. Tell us what felt wrong — even if you can't pinpoint why.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What felt off?
+      description: Describe the moment or interaction that bothered you.
+      placeholder: "When I tried to... it felt confusing because..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area of the app?
+      options:
+        - "Main screen / task list"
+        - "Adding or editing tasks"
+        - "Completing tasks / rewards"
+        - "Navigation / switching screens"
+        - "Settings / themes"
+        - "Notifications"
+        - "Onboarding / first use"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of issue?
+      options:
+        - "Confusing — didn't know what to do"
+        - "Slow — took too many taps or too long"
+        - "Ugly — visual issue, looks wrong"
+        - "Inconsistent — behaves differently than expected"
+        - "Missing feedback — did something but got no response"
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you improve it?
+      placeholder: "I think it would be better if..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop images here if you have them.
+    validations:
+      required: false

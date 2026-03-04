@@ -1,0 +1,45 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea? We'd love to hear it. Keep it simple — one idea per request.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+      description: Describe the feature or improvement.
+      placeholder: "I'd like to be able to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this help?
+      description: What problem does it solve? How would it improve your experience?
+      placeholder: "Right now I have to... and it would be faster if..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this to you?
+      options:
+        - "Nice to have"
+        - "Would use it often"
+        - "Really need this"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Any workarounds you're using now?
+      placeholder: "Currently I do X instead, but it's not ideal because..."
+    validations:
+      required: false
